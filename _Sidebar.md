@@ -7,8 +7,8 @@
 
 **O jogo**
 
-* [Storyline Game (com poucos jogadores)](https://github.com/LincolnUehara/storylineGame/wiki/Storyline-Game-(com-poucos-jogadores)))
-* [Storyline Game (com muitos jogadores)](https://github.com/LincolnUehara/storylineGame/wiki/Storyline-Game-(com-muitos-jogadores)))
+* [Storyline Game (com poucos jogadores)](https://github.com/LincolnUehara/storylineGame/wiki/Storyline-Game-(com-poucos-jogadores))
+* [Storyline Game (com muitos jogadores)](https://github.com/LincolnUehara/storylineGame/wiki/Storyline-Game-(com-muitos-jogadores))
 
 **Links**
 
