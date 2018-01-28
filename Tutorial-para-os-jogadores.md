@@ -33,7 +33,7 @@ git checkout master
 git branch -d  [seu_nome]
 ```
 
-5 - Após aceitarem as suas alterações no GitHub, faça um _git pull_ para atualizar as alterações. 
+6 - Após aceitarem as suas alterações no GitHub, faça um _git pull_ para atualizar as alterações. 
 ```
 git pull origin master
 ```
@@ -75,11 +75,11 @@ git checkout master
 git branch -d  [seu_nome]
 ```
 
-5 - Após aceitarem as suas alterações no GitHub, faça um _git pull_ para atualizar as alterações. 
+6 - Após aceitarem as suas alterações no GitHub, faça um _git pull_ para atualizar as alterações. 
 ```
 git pull origin master
 ```
 
-6 - Continue a realizar o passo 5 nas rodadas seguintes, para ver como a estória se desenvolve, quando chegar na sua vez, continue a partir do passo 2.
+7 - Continue a realizar o passo 5 nas rodadas seguintes, para ver como a estória se desenvolve, quando chegar na sua vez, continue a partir do passo 2.
 
 Visualmente, o fluxo em uma rodada fica assim:
