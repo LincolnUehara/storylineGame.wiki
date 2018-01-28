@@ -42,7 +42,7 @@ Você verá que aparecerão em seu repositório arquivos com os nomes dos partic
 
 # Começando a jogar!!!
 
-O processo é praticamente a mesma do "Primeiros passos", a diferença aqui é que vamos trabalhar num mesmo arquivo.
+O processo é praticamente o mesmo do "Primeiros passos", a diferença aqui é que vamos trabalhar num mesmo arquivo.
 
 **Para não haver conflito entre as versões do arquivo, em cada rodada uma única pessoa (ou grupo, no caso de ["Storyline Game (com muitos jogadores)"](https://github.com/LincolnUehara/storylineGame/wiki/Storyline-Game-(com-muitos-jogadores))) deverá realizar os passos seguintes.**
 
