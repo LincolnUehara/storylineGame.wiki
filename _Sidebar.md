@@ -2,14 +2,11 @@
 
 **Tutorial**
 
-* [Tutorial para os jogadores](https://github.com/LincolnUehara/storylineGame/wiki/Tutorial-para-os-jogadores)
-* [Tutorial para o mestre](https://github.com/LincolnUehara/storylineGame/wiki/Tutorial-para-o-mestre)
-
-**O jogo**
-
+* [Mexendo com o Git](https://github.com/LincolnUehara/storylineGame/wiki/Mexendo-com-o-Git)
 * [Storyline Game (com poucos jogadores)](https://github.com/LincolnUehara/storylineGame/wiki/Storyline-Game-(com-poucos-jogadores))
 * [Storyline Game (com muitos jogadores)](https://github.com/LincolnUehara/storylineGame/wiki/Storyline-Game-(com-muitos-jogadores))
 
 **Links**
 
+* [Troubleshoot pro mestre](https://github.com/LincolnUehara/storylineGame/wiki/Troubleshoot-pro-mestre)
 * [Referências](https://github.com/LincolnUehara/storylineGame/wiki/Referências)
