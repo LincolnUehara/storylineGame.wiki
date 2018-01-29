@@ -6,10 +6,6 @@ Vamos praticar um pouco para ter uma noção geral de como funciona.
 
 ![Image1-1.png](https://github.com/LincolnUehara/storylineGame/blob/master/fig/Image1-1.png)
 
-![Image1-2.png](https://github.com/LincolnUehara/storylineGame/blob/master/fig/Image1-2.png)
-
-![Image1-3.png](https://github.com/LincolnUehara/storylineGame/blob/master/fig/Image1-3.png)
-
 2 - Em sua máquina, vá para o diretório aonde você quer deixar o repositório. Utilize o _git clone_ para copiar o repositório da sua conta.
 ```
 cd Desktop/
@@ -31,9 +27,7 @@ git push -u origin [seu_nome]
 ```
 4 - No site do GitHub, faça um _pull request_. Não se esqueça de fazer _pull request_ do branch do seu nome!
 
-![Image1-4.png](https://github.com/LincolnUehara/storylineGame/blob/master/fig/Image1-4.png)
-
-![Image1-5.png](https://github.com/LincolnUehara/storylineGame/blob/master/fig/Image1-5.png)
+![Image1-2.png](https://github.com/LincolnUehara/storylineGame/blob/master/fig/Image1-2.png)
 
 5 - Em sua máquina, volte para a branch master e delete a branch com o seu nome.
 ```
@@ -46,7 +40,9 @@ git branch -d  [seu_nome]
 git pull origin master
 ```
 
-Você verá que aparecerão em seu repositório arquivos com os nomes dos participantes.
+Você verá que aparecerão em seu repositório arquivos com os nomes dos participantes. Visualmente, o fluxo do que aconteceu fica assim:
+
+![Image1-3.png](https://github.com/LincolnUehara/storylineGame/blob/master/fig/Image1-3.png)
 
 # Começando a jogar!!!
 
@@ -87,5 +83,3 @@ git pull origin master
 ```
 
 7 - Continue a realizar o passo 5 nas rodadas seguintes, para ver como a estória se desenvolve, quando chegar na sua vez, continue a partir do passo 2.
-
-Visualmente, o fluxo em uma rodada fica assim:
