@@ -1,8 +1,8 @@
 O mestre irá definir alguns itens aleatórios, e o grupo irá escrever uma estória na qual todos esses itens devem aparecer.
 
-Cada jogador é permitido a escrever somente uma única sentença em sua rodada.
+A estória será contada em um único arquivo txt ou markdown.
 
-A estória será contada em um único arquivo txt ou markdown. Os jogadores, um por um, deverão incluir a uma única frase na estória a cada rodada.
+Cada jogador é permitido a escrever somente uma única sentença em sua rodada.
 
 ### Exemplo
 
