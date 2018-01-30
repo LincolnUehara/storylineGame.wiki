@@ -18,24 +18,24 @@ git branch [seu_nome]
 git checkout [seu_nome]
 ```
 
-3 - Crie um arquivo com o seu nome e sobrenome. Salve as alterações utilizando _git add_ e _git commit_. Mande as alterações para o seu repositório através do _git push_.
+4 - Crie um arquivo com o seu nome e sobrenome. Salve as alterações utilizando _git add_ e _git commit_. Mande as alterações para o seu repositório através do _git push_.
 ```
 touch nome_sobrenome.txt
 git add nome_sobrenome.txt
 git commit -m "Mensagem qualquer."
 git push -u origin [seu_nome]
 ```
-4 - No site do GitHub, faça um _pull request_. Não se esqueça de fazer _pull request_ do branch do seu nome!
+5 - No site do GitHub, faça um _pull request_. Não se esqueça de fazer _pull request_ do branch do seu nome!
 
 ![Image1-2.png](https://github.com/LincolnUehara/storylineGame/blob/master/fig/Image1-2.png)
 
-5 - Em sua máquina, volte para a branch master e delete a branch com o seu nome.
+6 - Em sua máquina, volte para a branch master e delete a branch com o seu nome.
 ```
 git checkout master
 git branch -d  [seu_nome]
 ```
 
-6 - Após aceitarem as suas alterações no GitHub, faça um _git pull_ para atualizar na sua máquina. 
+7 - Após aceitarem as suas alterações no GitHub, faça um _git pull_ para atualizar na sua máquina. 
 ```
 git pull origin master
 ```
