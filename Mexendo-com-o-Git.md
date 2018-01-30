@@ -25,17 +25,19 @@ git add nome_sobrenome.txt
 git commit -m "Mensagem qualquer."
 git push -u origin [seu_nome]
 ```
-5 - No site do GitHub, faça um _pull request_. Não se esqueça de fazer _pull request_ do branch do seu nome!
+
+5 - No site do GitHub, confira em seu repositório se o seu novo _branch_ está aparecendo. Faça um _pull request_ e realize o `merge`.
 
 ![Image1-2.png](https://github.com/LincolnUehara/storylineGame/blob/master/fig/Image1-2.png)
 
-6 - Em sua máquina, volte para a branch master e delete a branch com o seu nome.
+6 - Em sua máquina, volte para a branch master e delete a branch com o seu nome. Realize o `git pull` para atualizar branch master na sua máquina 
 ```
 git checkout master
 git branch -d  [seu_nome]
+git pull origin master
 ```
 
-Você verá que em seu repositório na da sua conta GitHub aparecerá um arquivo com o seu nome, e no repositório do mestre haverá o seu arquivo e de todos os participantes. Visualmente, o fluxo do que aconteceu fica assim:
+Você verá que em seu repositório na da sua conta GitHub aparecerá um arquivo com o seu nome na branch master, e o mesmo ocorrerá no repositório em sua máquina. no repositório do mestre haverá o seu arquivo e de todos os participantes. Visualmente, o fluxo do que aconteceu fica assim:
 
 ![Image1-3.png](https://github.com/LincolnUehara/storylineGame/blob/master/fig/Image1-3.png)
 
@@ -65,6 +67,10 @@ git commit -m "Mensagem qualquer."
 git push -u origin [seu_nome]
 ```
 4 - No site do GitHub, faça um pull request, como mostrado no "Primeiros Passos".
+
+No site do GitHub, faça um _pull request_. Não se esqueça de fazer _pull request_ do branch do seu nome!
+
+![Image1-2.png](https://github.com/LincolnUehara/storylineGame/blob/master/fig/Image1-2.png)
 
 5 - Em sua máquina, volte para a branch master e delete a branch com o seu nome.
 ```
