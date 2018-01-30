@@ -2,7 +2,7 @@
 
 Vamos praticar um pouco para ter uma noção geral de como funciona.
 
-1 - Faça o _fork_ do repositório em questão para a sua conta no GitHub.
+1 - Faça o _fork_ do repositório que o mestre vai passar para a sua conta no GitHub.
 
 ![Image1-1.png](https://github.com/LincolnUehara/storylineGame/blob/master/fig/Image1-1.png)
 
@@ -35,12 +35,7 @@ git checkout master
 git branch -d  [seu_nome]
 ```
 
-7 - Após aceitarem as suas alterações no GitHub, faça um _git pull_ para atualizar na sua máquina. 
-```
-git pull origin master
-```
-
-Você verá que aparecerão em seu repositório arquivos com os nomes dos participantes. Visualmente, o fluxo do que aconteceu fica assim:
+Você verá que em seu repositório na da sua conta GitHub aparecerá um arquivo com o seu nome, e no repositório do mestre haverá o seu arquivo e de todos os participantes. Visualmente, o fluxo do que aconteceu fica assim:
 
 ![Image1-3.png](https://github.com/LincolnUehara/storylineGame/blob/master/fig/Image1-3.png)
 
