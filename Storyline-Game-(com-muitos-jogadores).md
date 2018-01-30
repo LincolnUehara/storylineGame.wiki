@@ -2,7 +2,7 @@ Os jogadores serão divididos em dois ou mais grupos. O mestre pode definir algu
 
 A estória deve ser a respeito de um único personagem, e deve ser escrita em um único arquivo txt ou markdown.
 
-Todos de um grupo devem fazer _pull request_ com a sua própria frase, e o outro grupo escolherá com qual commit será feito o merge com o _master_. (Consequently each group will submit only one sentence.)
+Todos de um grupo devem fazer _pull request_ com a sua própria frase, e o outro grupo escolherá com qual commit será feito o merge com o _master_.
 
 ### Exemplo
 
