@@ -10,6 +10,7 @@ Vamos praticar um pouco para ter uma noção geral de como funciona.
 ```
 cd Desktop/
 git clone [link_do_repositório_NA_SUA_CONTA_GITHUB]
+cd [nome_do_repositório]
 ```
 
 3 - Crie uma `branch` com o seu nome e dê um `checkout` para trabalhar nela.
